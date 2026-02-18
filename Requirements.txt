@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+jinja2
+httpx
+pydantic
+starlette
+ibm-cos-sdk
+apscheduler
+python-dotenv
+langchain-ibm
+openpyxl
+pandas
+itsdangerous
+python-multipart
